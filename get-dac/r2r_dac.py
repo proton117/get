@@ -35,7 +35,7 @@ if __name__ == "__main__":
                 dac.set_voltage(voltage)
 
             except ValueError:
-                print("Вы вели не число. Попробуйте ещё раз\n")
+                print("Вы вели не число.\n")
 
     finally:
         dac.deinit()
