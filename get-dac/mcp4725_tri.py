@@ -7,7 +7,7 @@ signal_frequency = 10
 sampling_frequency = 1000
 
 try:
-    dac = mcp.MCP4725(3.290, 0x61, True)
+    dac = mcp.MCP4725(5, 0x61, True)
 
     start_time = time.time()
 
